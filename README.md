@@ -7,10 +7,14 @@
 
 <a href="https://minseo.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/room-banner-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
-    <img src="./assets/room-banner-light.svg" width="100%" alt="Minseo's room — an animated pixel-art CRT, plants and a pink guitar. Step inside.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-mobile-dark.svg">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/room-banner-mobile-light.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/room-banner-light.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/room-animated-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/room-animated-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/room-animated-dark.svg">
+    <img src="./assets/room-animated-light.svg" width="100%" alt="Minseo's room — a pixel-art CRT, plants and a pink guitar. Step inside.">
   </picture>
 </a>
 

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-labelledby="title desc">
+<title id="title">Minseo’s studio</title><desc id="desc">A pixel-art studio with a CRT, plants and a pink guitar.</desc>
+<style>
+@keyframes cursor { 0%,45%,100% { opacity:1 } 55%,95% { opacity:.15 } }
+@keyframes light { 0%,100% { opacity:.08 } 50% { opacity:.24 } }
+.terminal-cursor { animation:cursor 1.6s linear infinite }
+.crt-glow,.window-glow { animation:light 6s cubic-bezier(.77,0,.175,1) infinite }
+.window-glow { animation-delay:-3s }
+@media (prefers-reduced-motion: reduce) {
+.terminal-cursor,.crt-glow,.window-glow { animation:none }
+.terminal-cursor { opacity:1 }
+.crt-glow,.window-glow { opacity:.12 }
+}
+</style>
+<rect width="480" height="240" rx="8" fill="#e8f1ff"/>
+<g font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
+<text x="20" y="38" fill="#3a5d97" font-size="13" letter-spacing="1">MINSEO LEE</text>
+<text x="18" y="105" fill="#123571" font-size="35" font-weight="750">Minseo’s<tspan x="18" dy="43">studio</tspan></text>
+
+<text x="20" y="208" fill="#123571" font-size="13">Step into my room ↗</text>
+</g>
+<svg x="235" y="0" width="240" height="240" viewBox="0 0 216 120" shape-rendering="crispEdges">
+<path fill="#c8def7" d="M12 8h192v101H12z"/>
+<path fill="#9eb8ad" d="M12 109h192v2H12zM12 8h192v2H12z"/>
+<path fill="#a8d1d1" d="M22 17h38v43H22z"/>
+<path fill="#e8f1df" d="M26 21h30v35H26z"/>
+<path fill="#c1dedb" d="M26 38h14v18H26zM44 28h12v28H44z"/>
+<path fill="#9eb8ad" d="M40 17h2v43h-2zM22 36h38v2H22z"/>
+<path fill="#fff8dd" d="M145 16h30v32h-30z"/>
+<path stroke="#8ca39a" stroke-width="2" fill="none" d="m149 40 5-5 4 3 4-10 4 7 5-4"/>
+<path fill="#b99b7e" d="M28 80h111v6H28zM33 86h5v23h-5zM128 86h5v23h-5z"/>
+<path fill="#c2c7ad" d="M64 43h53v34H64z"/>
+<path fill="#8b9a88" d="M67 77h47v3H67zM85 76h10v4H85z"/>
+<path fill="#233b3e" d="M69 48h43v23H69z"/><rect class="crt-glow" x="69" y="48" width="43" height="23" fill="#72e1ce" opacity=".12"/>
+<path fill="#72e1ce" d="M74 53h3v3h-3zM79 56h3v3h-3zM74 59h3v3h-3z"/>
+<path class="terminal-cursor" fill="#72e1ce" d="M84 62h11v2H84z"/><rect class="window-glow" x="26" y="21" width="30" height="35" fill="#ffdf9f" opacity=".12"/>
+<path fill="#dfdfc7" d="M67 83h48v6H67zM120 82h7v7h-7z"/>
+<path fill="#758c7d" d="M72 84h2v2h-2zM77 84h2v2h-2zM82 84h2v2h-2zM87 84h2v2h-2zM92 84h2v2h-2zM97 84h2v2h-2zM102 84h2v2h-2z"/>
+<path fill="#b18c78" d="M38 70h15v10H38z"/>
+<path fill="#749b7c" d="M44 48h3v24h-3zM34 52h9v5h-9zM47 44h10v5H47zM47 59h10v5H47zM37 62h8v5h-8z"/>
+<path fill="#a38f78" d="M153 63h4v39h-4zM150 102h11v4h-11z"/>
+<path fill="#f393b0" d="M169 26h5v37h-5zM167 26h9v8h-9zM161 63h8v6h7v-6h7v11h4v18h-5v8h-18v-5h-7V79h4z"/>
+<path fill="#ebbbc8" d="M164 74h14v18h-14z"/>
+<path fill="#847c75" d="M170 35h2v50h-2zM167 87h9v3h-9z"/>
+<path fill="#abb2a1" d="M88 97h24v4H88zM98 101h4v8h-4z"/>
+<path fill="#93aca2" d="M130 31h3v5h-3zM127 34h9v2h-9z"/>
+</svg></svg>
