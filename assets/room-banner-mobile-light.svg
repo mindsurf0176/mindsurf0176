@@ -1,5 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="480" height="240" viewBox="0 0 480 240" role="img" aria-labelledby="title desc">
 <title id="title">Minseo’s studio</title><desc id="desc">A pixel-art studio with a CRT, plants and a pink guitar.</desc>
+<style>
+@keyframes cursor { 0%,45%,100% { opacity:1 } 55%,95% { opacity:.15 } }
+@keyframes light { 0%,100% { opacity:.08 } 50% { opacity:.24 } }
+.terminal-cursor { animation:cursor 1.6s linear infinite }
+.crt-glow,.window-glow { animation:light 6s cubic-bezier(.77,0,.175,1) infinite }
+.window-glow { animation-delay:-3s }
+@media (prefers-reduced-motion: reduce) {
+.terminal-cursor,.crt-glow,.window-glow { animation:none }
+.terminal-cursor { opacity:1 }
+.crt-glow,.window-glow { opacity:.12 }
+}
+</style>
 <rect width="480" height="240" rx="8" fill="#e8f1ff"/>
 <g font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
 <text x="20" y="38" fill="#3a5d97" font-size="13" letter-spacing="1">MINSEO LEE</text>
@@ -19,8 +31,9 @@
 <path fill="#b99b7e" d="M28 80h111v6H28zM33 86h5v23h-5zM128 86h5v23h-5z"/>
 <path fill="#c2c7ad" d="M64 43h53v34H64z"/>
 <path fill="#8b9a88" d="M67 77h47v3H67zM85 76h10v4H85z"/>
-<path fill="#233b3e" d="M69 48h43v23H69z"/>
-<path fill="#72e1ce" d="M74 53h3v3h-3zM79 56h3v3h-3zM74 59h3v3h-3zM84 62h11v2H84z"/>
+<path fill="#233b3e" d="M69 48h43v23H69z"/><rect class="crt-glow" x="69" y="48" width="43" height="23" fill="#72e1ce" opacity=".12"/>
+<path fill="#72e1ce" d="M74 53h3v3h-3zM79 56h3v3h-3zM74 59h3v3h-3z"/>
+<path class="terminal-cursor" fill="#72e1ce" d="M84 62h11v2H84z"/><rect class="window-glow" x="26" y="21" width="30" height="35" fill="#ffdf9f" opacity=".12"/>
 <path fill="#dfdfc7" d="M67 83h48v6H67zM120 82h7v7h-7z"/>
 <path fill="#758c7d" d="M72 84h2v2h-2zM77 84h2v2h-2zM82 84h2v2h-2zM87 84h2v2h-2zM92 84h2v2h-2zM97 84h2v2h-2zM102 84h2v2h-2z"/>
 <path fill="#b18c78" d="M38 70h15v10H38z"/>
