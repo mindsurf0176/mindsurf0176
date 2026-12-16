@@ -11,34 +11,44 @@ AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니
 
 [민서의 방 ↗](https://minseo.dev/) · [프로필](https://minseo.dev/profile/) · [Neural Lab](https://neuralab.kr) · [이메일](mailto:mindsurf0176@gmail.com)
 
-## 요즘 만드는 것
+## 만드는 도구들
 
-영상 편집기 **Montic**과 편집 규칙을 담는 **EditStyle**을 연결하고 있습니다.
+| 프로젝트 | 하는 일 |
+| :--- | :--- |
+| [**OpenDocs ↗**](https://github.com/mindsurf0176/opendocs) | 문서의 원래 레이아웃을 살리는 편집기. CLI·MCP로 AI도 문서를 편집합니다. [웹에서 열기](https://mindsurf0176.github.io/opendocs/) |
+| [**PIEMU ↗**](https://github.com/mindsurf0176/PIEMU) | iPhone·iPad에서 3DS·DS·Game Boy 게임을 터치와 게임패드로. [앱 둘러보기](https://mindsurf0176.github.io/PIEMU/) |
+| [**Linker ↗**](https://github.com/mindsurf0176/linker) | Codex·Claude 사이의 작업 인계와 팀 보드. PR 변경·검증·남은 일을 함께 넘깁니다. [연결 안내](https://mindsurf0176.github.io/linker/) |
+| [**Montic ↗**](https://github.com/mindsurf0176/montic-releases) | 대사로 컷을 고르고, MCP로 편집안을 확인하는 macOS 영상 편집기. [앱 둘러보기](https://montic.me) |
+| [**EditStyle ↗**](https://github.com/mindsurf0176/editstyle) | 컷·자막·효과 규칙을 저장해 다음 영상에 재사용합니다. [Montic 연결](https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md) |
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://montic.me">Montic ↗</a></h3>
-      <a href="https://montic.me"><img src="./assets/montic-editor.webp" width="100%" alt="Montic 실제 편집 화면 — 강릉 영상, 대사와 타임라인"></a>
-      <p>대사로 컷을 고르고, MCP로 편집안을 확인하는 macOS 영상 편집기.</p>
-      <p><a href="https://montic.me">앱 둘러보기</a> · <a href="https://github.com/mindsurf0176/montic-releases">다운로드·릴리스</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/mindsurf0176/editstyle">EditStyle ↗</a></h3>
-      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle 편집 계획 도식 — 2초 리액션 컷, 112% 확대와 자막 타이밍"></a>
-      <p>컷·자막·효과를 <code>EDITSTYLE.md</code>로 저장해 Montic과 에이전트에서 재사용합니다.</p>
-      <p><a href="https://github.com/mindsurf0176/editstyle">코드·스킬</a> · <a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Montic 연결</a></p>
-    </td>
-  </tr>
-</table>
+<details>
+<summary>다섯 도구의 실제 화면과 편집 규칙 보기</summary>
+
+### [OpenDocs](https://github.com/mindsurf0176/opendocs)
+
+<a href="https://mindsurf0176.github.io/opendocs/"><img src="https://raw.githubusercontent.com/mindsurf0176/opendocs/main/docs/assets/mac-home.png" width="100%" alt="OpenDocs 실제 macOS 문서 작업 공간"></a>
+
+### [PIEMU](https://github.com/mindsurf0176/PIEMU)
+
+<a href="https://mindsurf0176.github.io/PIEMU/"><img src="https://raw.githubusercontent.com/mindsurf0176/PIEMU/main/docs/images/controller-showcase.png" width="100%" alt="PIEMU의 세로·가로 3DS 및 GBA 터치 컨트롤러 화면"></a>
+
+### [Linker](https://github.com/mindsurf0176/linker)
+
+<a href="https://mindsurf0176.github.io/linker/"><img src="https://raw.githubusercontent.com/mindsurf0176/linker/main/docs/assets/tasks-en.png" width="100%" alt="Linker 실제 작업 보드 — 작업 상태, 담당자와 구조화된 인계"></a>
+
+### [Montic](https://montic.me)
+
+<a href="https://montic.me"><img src="./assets/montic-editor.webp" width="100%" alt="Montic 실제 편집 화면 — 강릉 영상, 대사와 타임라인"></a>
+
+### [EditStyle](https://github.com/mindsurf0176/editstyle)
+
+<a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle 편집 계획 도식 — 2초 리액션 컷, 112% 확대와 자막 타이밍"></a>
+
+Montic과 에이전트가 같은 `EDITSTYLE.md` 규칙을 읽고 편집에 사용합니다.
+
+</details>
 
 ## 함께 꺼내 놓은 작업
-
-**[OpenDocs ↗](https://github.com/mindsurf0176/opendocs)** · 문서 작업 공간<br>
-DOCX·HWPX·XLSX·PPTX를 열고, CLI와 MCP로 에이전트도 문서를 편집합니다.
-
-**[PIEMU ↗](https://github.com/mindsurf0176/PIEMU)** · iPhone·iPad 에뮬레이터<br>
-3DS부터 Game Boy까지, 터치와 게임패드로 플레이합니다.
 
 **[Crew Unified ↗](https://github.com/mindsurf0176/crew-unified)** · AI 에이전트 런타임<br>
 모델 연결을 바꿔도 도구·훅·승인 규칙을 유지합니다. 소스 알파로 공개했습니다.
