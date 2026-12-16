@@ -1,51 +1,59 @@
-<p>
-  <a href="https://aitop100.org/"><img align="left" src="./assets/aitop100-finalist.png" alt="AI TOP 100 (CAMPUS) 2026 Finalist" width="48"></a>
-  <strong>AI TOP 100 (CAMPUS) · 2026&nbsp;Finalist</strong><br>
-  One of 100 finalists selected from 3,000 students.
-</p>
+<a href="https://minseo.dev/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
+    <img src="./assets/room-banner-light.svg" width="100%" alt="이민서의 작업실 — 브라운관, 식물과 분홍 기타가 있는 픽셀 방. 민서의 방 들어가기">
+  </picture>
+</a>
 
-<br clear="left">
+AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니다.
 
-<p align="center">
-  <img src="./assets/profile-workbench.webp" alt="Minseo Lee — A little studio for useful things. AI products, local tools, and technical art." width="100%">
-</p>
+[민서의 방 ↗](https://minseo.dev/) · [프로필](https://minseo.dev/profile/) · [Neural Lab](https://neuralab.kr) · [이메일](mailto:mindsurf0176@gmail.com)
 
-<p align="center">
-  I build AI products, local-first tools, and game-asset pipelines.<br>
-  <a href="https://neuralab.kr"><strong>Neural Lab ↗</strong></a>
-  &nbsp;&nbsp;·&nbsp;&nbsp;
-  <a href="mailto:mindsurf0176@gmail.com"><strong>Say hello ↗</strong></a>
-</p>
+## 요즘 만드는 것
 
-## On my workbench
+영상 편집기 **Montic**과 편집 규칙을 담는 **EditStyle**을 연결하고 있습니다.
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/workbench-editstyle.webp" width="100%" alt="EditStyle — an illustrated video editing timeline"></a>
-      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>
-      Describe an edit in a sentence and render the video locally.</p>
+      <h3><a href="https://montic.me">Montic ↗</a></h3>
+      <a href="https://montic.me"><img src="./assets/montic-editor.webp" width="100%" alt="Montic 실제 편집 화면 — 강릉 영상, 대사와 타임라인"></a>
+      <p>대사를 읽으며 자르는 macOS 영상 편집기. 로컬 타임라인과 내장 MCP로 편집안을 확인하고 적용합니다.</p>
+      <p><a href="https://montic.me">앱 둘러보기</a> · <a href="https://github.com/mindsurf0176/montic-releases">다운로드·릴리스</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/pixelforge-mcp"><img src="./assets/workbench-pixelforge.webp" width="100%" alt="PixelForge MCP — a fox illustration turned into a pixel sprite"></a>
-      <p><a href="https://github.com/mindsurf0176/pixelforge-mcp"><strong>PixelForge MCP ↗</strong></a><br>
-      Turn illustrations into pixel sprites with a shared palette.</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/waveguard"><img src="./assets/workbench-waveguard.webp" width="100%" alt="WaveGuard — a circuit board and signal waveforms"></a>
-      <p><a href="https://github.com/mindsurf0176/waveguard"><strong>WaveGuard ↗</strong></a><br>
-      Replay Wi-Fi CSI recordings and inspect their waveforms.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/deskpet"><img src="./assets/workbench-deskpet.webp" width="100%" alt="DeskPet — a pixel cat perched on a terminal window"></a>
-      <p><a href="https://github.com/mindsurf0176/deskpet"><strong>DeskPet ↗</strong></a><br>
-      A <a href="https://github.com/mindsurf0176/deskpet/releases/tag/v1.3">macOS desktop pet</a> that reacts as your coding agent works.</p>
+      <h3><a href="https://github.com/mindsurf0176/editstyle">EditStyle ↗</a></h3>
+      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle 편집 계획 도식 — 2초 리액션 컷, 112% 확대와 자막 타이밍"></a>
+      <p>컷의 호흡, 자막과 효과를 <code>EDITSTYLE.md</code>에 저장합니다. Montic과 AI 에이전트가 같은 규칙을 읽습니다.</p>
+      <p><a href="https://github.com/mindsurf0176/editstyle">코드·스킬</a> · <a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Montic 연결</a></p>
     </td>
   </tr>
 </table>
 
-<p align="center">
-  <sub>Made with care, by Minseo.</sub>
+## 함께 꺼내 놓은 작업
+
+| 프로젝트 | 하는 일 |
+| :--- | :--- |
+| [**OpenDocs ↗**](https://github.com/mindsurf0176/opendocs) | DOCX·HWPX·XLSX·PPTX를 여는 문서 작업 공간. CLI와 MCP로 에이전트도 문서를 편집합니다. |
+| [**PIEMU ↗**](https://github.com/mindsurf0176/PIEMU) | iPhone·iPad용 휴대용 게임기 에뮬레이터. 3DS부터 Game Boy까지, 터치와 게임패드로 플레이합니다. |
+| [**Crew Unified ↗**](https://github.com/mindsurf0176/crew-unified) | 모델 연결을 바꿔도 도구·훅·승인 규칙을 유지하는 AI 에이전트 런타임. 소스 알파로 공개했습니다. |
+
+<details>
+<summary>작업실의 다른 도구들</summary>
+
+- [PixelForge MCP](https://github.com/mindsurf0176/pixelforge-mcp) — 일러스트를 공통 팔레트의 픽셀 스프라이트로
+- [DeskPet](https://github.com/mindsurf0176/deskpet) — 코딩 에이전트의 상태에 반응하는 macOS 데스크톱 펫
+- [WaveGuard](https://github.com/mindsurf0176/waveguard) — Wi-Fi CSI 기록과 파형을 살펴보는 오프라인 데모
+- [AssetForge](https://github.com/mindsurf0176/assetforge) — 2D 게임 에셋 정규화·검증·엔진 내보내기
+- [공개 저장소 전체 ↗](https://github.com/mindsurf0176?tab=repositories&type=public)
+
+</details>
+
+<p>
+  <a href="https://aitop100.org/"><img align="left" src="./assets/aitop100-finalist.png" alt="AI TOP 100 CAMPUS 2026 Finalist" width="40"></a>
+  <strong>AI TOP 100 (CAMPUS) · 2026 Finalist</strong><br>
+  참가 학생 3,000명 중 본선 100인 선정
 </p>
+<br clear="left">
+
+<p align="right"><sub>Made with care, by Minseo.</sub></p>
