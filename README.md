@@ -1,74 +1,84 @@
+<p>
+  <a href="https://aitop100.org/"><img align="left" src="./assets/aitop100-finalist.png" alt="AI TOP 100 (CAMPUS) 2026 Finalist" width="44"></a>
+  <strong>AI TOP 100 (CAMPUS) · 2026 Finalist</strong><br>
+  One of 100 finalists selected from 3,000 students.
+</p>
+<br clear="left">
+
+<a href="https://minseo.dev/profile/en/"><img src="./assets/profile-workbench.webp" width="100%" alt="Minseo Lee. A little studio for useful things. A cobalt-blue terminal, pixel cat, plants and creative tools."></a>
+
+<p align="center">
+  I build AI products, local-first tools, and creative workflows.<br>
+  <a href="https://minseo.dev/profile/en/"><strong>About me ↗</strong></a> ·
+  <a href="https://minseo.dev/"><strong>Step into my room ↗</strong></a> ·
+  <a href="https://neuralab.kr"><strong>Neural Lab ↗</strong></a> ·
+  <a href="mailto:mindsurf0176@gmail.com"><strong>Say hello ↗</strong></a>
+</p>
+
+## On my workbench
+
+[**OpenDocs**](https://github.com/mindsurf0176/opendocs) · [**PIEMU**](https://github.com/mindsurf0176/PIEMU) · [**Linker**](https://github.com/mindsurf0176/linker) · [**Montic**](https://github.com/mindsurf0176/montic-releases) · [**EditStyle**](https://github.com/mindsurf0176/editstyle)
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/opendocs"><img src="./assets/project-opendocs.svg" width="100%" alt="OpenDocs — document workspace"></a>
+      <a href="https://github.com/mindsurf0176/opendocs"><img src="https://raw.githubusercontent.com/mindsurf0176/opendocs/main/docs/assets/mac-home.png" width="100%" alt="OpenDocs desktop document workspace"></a>
+      <p><a href="https://github.com/mindsurf0176/opendocs"><strong>OpenDocs ↗</strong></a><br>Edit documents in their original layout, with CLI and MCP tools for AI agents.</p>
+      <p><a href="https://mindsurf0176.github.io/opendocs/">Try the web app ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/PIEMU"><img src="./assets/project-piemu.svg" width="100%" alt="PIEMU — pocket playground"></a>
+      <a href="https://github.com/mindsurf0176/PIEMU"><img src="https://raw.githubusercontent.com/mindsurf0176/PIEMU/main/docs/images/controller-showcase.png" width="100%" alt="PIEMU portrait and landscape handheld controls"></a>
+      <p><a href="https://github.com/mindsurf0176/PIEMU"><strong>PIEMU ↗</strong></a><br>3DS, DS and Game Boy on iPhone and iPad, with touch controls and gamepads.</p>
+      <p><a href="https://mindsurf0176.github.io/PIEMU/">Explore the app ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/linker"><img src="./assets/project-linker.svg" width="100%" alt="Linker — humans + agents"></a>
+      <a href="https://github.com/mindsurf0176/linker"><img src="https://raw.githubusercontent.com/mindsurf0176/linker/main/docs/assets/tasks-en.png" width="100%" alt="Linker task board with structured handoffs and team chat"></a>
+      <p><a href="https://github.com/mindsurf0176/linker"><strong>Linker ↗</strong></a><br>Pass changes, checks and next steps between Codex and Claude. Keep the team on one board.</p>
+      <p><a href="https://mindsurf0176.github.io/linker/">See how it works ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/montic-releases"><img src="./assets/project-montic.svg" width="100%" alt="Montic — cut by script"></a>
+      <a href="https://github.com/mindsurf0176/montic-releases"><img src="./assets/montic-editor.webp" width="100%" alt="Montic video editor with transcript and timeline"></a>
+      <p><a href="https://github.com/mindsurf0176/montic-releases"><strong>Montic ↗</strong></a><br>A local-first macOS video editor. Cut by transcript and review agent edits through built-in MCP.</p>
+      <p><a href="https://montic.me/en">Explore the editor ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/project-editstyle.svg" width="100%" alt="EditStyle — style by rules"></a>
+      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle reaction cut, zoom and caption timing plan"></a>
+      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Save pacing, captions and effects in EDITSTYLE.md. Reuse the same rules in Montic and AI agents.</p>
+      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/mindsurf0176/crew-unified"><img src="./assets/project-crew.svg" width="100%" alt="Crew Unified — one shared runtime"></a>
+      <a href="https://github.com/mindsurf0176/crew-unified"><img src="https://raw.githubusercontent.com/mindsurf0176/crew-unified/main/assets/dashboard.png" width="100%" alt="Crew Unified local model connection dashboard"></a>
+      <p><a href="https://github.com/mindsurf0176/crew-unified"><strong>Crew Unified ↗</strong></a><br>Switch model connections while keeping tools, hooks and approval rules. Available as a source alpha.</p>
+      <p><a href="https://github.com/mindsurf0176/crew-unified">Read the setup guide ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+### Also in the studio
+
+[PixelForge MCP](https://github.com/mindsurf0176/pixelforge-mcp) — illustrations into pixel sprites with a shared palette.<br>
+[DeskPet](https://github.com/mindsurf0176/deskpet) — a macOS desktop pet that reacts to your coding agent.<br>
+[WaveGuard](https://github.com/mindsurf0176/waveguard) — an offline demo for replaying Wi-Fi CSI recordings.<br>
+[AssetForge](https://github.com/mindsurf0176/assetforge) — normalize, validate and export 2D game assets.<br>
+[Browse all public repositories ↗](https://github.com/mindsurf0176?tab=repositories&type=public)
+
 <a href="https://minseo.dev/">
   <picture>
     <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-mobile-dark.svg">
     <source media="(max-width: 600px)" srcset="./assets/room-banner-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
-    <img src="./assets/room-banner-light.svg" width="100%" alt="이민서의 작업실 — 브라운관, 식물과 분홍 기타가 있는 픽셀 방. 민서의 방 들어가기">
+    <img src="./assets/room-banner-light.svg" width="100%" alt="Minseo's room — a pixel-art CRT, plants and a pink guitar. Step inside.">
   </picture>
 </a>
 
-AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니다.
-
-[민서의 방 ↗](https://minseo.dev/) · [프로필](https://minseo.dev/profile/) · [Neural Lab](https://neuralab.kr) · [이메일](mailto:mindsurf0176@gmail.com)
-
-## 만드는 도구들
-
-| 프로젝트 | 하는 일 |
-| :--- | :--- |
-| [**OpenDocs ↗**](https://github.com/mindsurf0176/opendocs) | 문서의 원래 레이아웃을 살리는 편집기. CLI·MCP로 AI도 문서를 편집합니다. [웹에서 열기](https://mindsurf0176.github.io/opendocs/) |
-| [**PIEMU ↗**](https://github.com/mindsurf0176/PIEMU) | iPhone·iPad에서 3DS·DS·Game Boy 게임을 터치와 게임패드로. [앱 둘러보기](https://mindsurf0176.github.io/PIEMU/) |
-| [**Linker ↗**](https://github.com/mindsurf0176/linker) | Codex·Claude 사이의 작업 인계와 팀 보드. PR 변경·검증·남은 일을 함께 넘깁니다. [연결 안내](https://mindsurf0176.github.io/linker/) |
-| [**Montic ↗**](https://github.com/mindsurf0176/montic-releases) | 대사로 컷을 고르고, MCP로 편집안을 확인하는 macOS 영상 편집기. [앱 둘러보기](https://montic.me) |
-| [**EditStyle ↗**](https://github.com/mindsurf0176/editstyle) | 컷·자막·효과 규칙을 저장해 다음 영상에 재사용합니다. [Montic 연결](https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md) |
-
-<details>
-<summary>다섯 도구의 실제 화면과 편집 규칙 보기</summary>
-
-### [OpenDocs](https://github.com/mindsurf0176/opendocs)
-
-<a href="https://mindsurf0176.github.io/opendocs/"><img src="https://raw.githubusercontent.com/mindsurf0176/opendocs/main/docs/assets/mac-home.png" width="100%" alt="OpenDocs 실제 macOS 문서 작업 공간"></a>
-
-### [PIEMU](https://github.com/mindsurf0176/PIEMU)
-
-<a href="https://mindsurf0176.github.io/PIEMU/"><img src="https://raw.githubusercontent.com/mindsurf0176/PIEMU/main/docs/images/controller-showcase.png" width="100%" alt="PIEMU의 세로·가로 3DS 및 GBA 터치 컨트롤러 화면"></a>
-
-### [Linker](https://github.com/mindsurf0176/linker)
-
-<a href="https://mindsurf0176.github.io/linker/"><img src="https://raw.githubusercontent.com/mindsurf0176/linker/main/docs/assets/tasks-en.png" width="100%" alt="Linker 실제 작업 보드 — 작업 상태, 담당자와 구조화된 인계"></a>
-
-### [Montic](https://montic.me)
-
-<a href="https://montic.me"><img src="./assets/montic-editor.webp" width="100%" alt="Montic 실제 편집 화면 — 강릉 영상, 대사와 타임라인"></a>
-
-### [EditStyle](https://github.com/mindsurf0176/editstyle)
-
-<a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle 편집 계획 도식 — 2초 리액션 컷, 112% 확대와 자막 타이밍"></a>
-
-Montic과 에이전트가 같은 `EDITSTYLE.md` 규칙을 읽고 편집에 사용합니다.
-
-</details>
-
-## 함께 꺼내 놓은 작업
-
-**[Crew Unified ↗](https://github.com/mindsurf0176/crew-unified)** · AI 에이전트 런타임<br>
-모델 연결을 바꿔도 도구·훅·승인 규칙을 유지합니다. 소스 알파로 공개했습니다.
-
-<details>
-<summary>작업실의 다른 도구들</summary>
-
-- [PixelForge MCP](https://github.com/mindsurf0176/pixelforge-mcp) — 일러스트를 공통 팔레트의 픽셀 스프라이트로
-- [DeskPet](https://github.com/mindsurf0176/deskpet) — 코딩 에이전트의 상태에 반응하는 macOS 데스크톱 펫
-- [WaveGuard](https://github.com/mindsurf0176/waveguard) — Wi-Fi CSI 기록과 파형을 살펴보는 오프라인 데모
-- [AssetForge](https://github.com/mindsurf0176/assetforge) — 2D 게임 에셋 정규화·검증·엔진 내보내기
-- [공개 저장소 전체 ↗](https://github.com/mindsurf0176?tab=repositories&type=public)
-
-</details>
-
-<p>
-  <a href="https://aitop100.org/"><img align="left" src="./assets/aitop100-finalist.png" alt="AI TOP 100 CAMPUS 2026 Finalist" width="40"></a>
-  <strong>AI TOP 100 (CAMPUS) · 2026 Finalist</strong><br>
-  참가 학생 3,000명 중 본선 100인 선정
-</p>
-<br clear="left">
-
-<p align="right"><sub>Made with care, by Minseo.</sub></p>
+<p align="center"><sub>Made with care, by Minseo.</sub></p>

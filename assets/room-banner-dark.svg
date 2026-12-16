@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="240" viewBox="0 0 960 240" role="img" aria-labelledby="title desc">
-<title id="title">이민서의 작업실</title><desc id="desc">로컬 도구와 AI를 만드는 작은 방. 브라운관, 식물, 분홍 기타가 있는 픽셀아트.</desc>
+<title id="title">Minseo’s studio</title><desc id="desc">A pixel-art studio with a CRT, plants and a pink guitar.</desc>
 <rect width="960" height="240" rx="8" fill="#161c2b"/>
 <g font-family="'Apple SD Gothic Neo','Malgun Gothic',sans-serif">
 <text x="32" y="48" fill="#a9bcbf" font-size="14" letter-spacing="3">MINSEO LEE / SOFTWARE DEVELOPER</text>
-<text x="30" y="110" fill="#edf1e8" font-size="44" font-weight="750">이민서의 작업실</text>
-<text x="32" y="150" fill="#a9bcbf" font-size="19">영상부터 문서까지, 직접 만드는 도구들.</text>
-<text x="32" y="208" fill="#edf1e8" font-size="16">민서의 방 들어가기 ↗</text>
+<text x="30" y="110" fill="#edf1e8" font-size="44" font-weight="750">Minseo’s studio</text>
+<text x="32" y="150" fill="#a9bcbf" font-size="19">Local tools. Creative experiments.</text>
+<text x="32" y="208" fill="#edf1e8" font-size="16">Step into my room ↗</text>
 </g>
 <svg x="528" y="0" width="432" height="240" viewBox="0 0 216 120" shape-rendering="crispEdges">
 <path fill="#273347" d="M12 8h192v101H12z"/>
@@ -20,13 +20,13 @@
 <path fill="#c2c7ad" d="M64 43h53v34H64z"/>
 <path fill="#8b9a88" d="M67 77h47v3H67zM85 76h10v4H85z"/>
 <path fill="#233b3e" d="M69 48h43v23H69z"/>
-<path fill="#9ad1be" d="M74 53h3v3h-3zM79 56h3v3h-3zM74 59h3v3h-3zM84 62h11v2H84z"/>
+<path fill="#72e1ce" d="M74 53h3v3h-3zM79 56h3v3h-3zM74 59h3v3h-3zM84 62h11v2H84z"/>
 <path fill="#dfdfc7" d="M67 83h48v6H67zM120 82h7v7h-7z"/>
 <path fill="#758c7d" d="M72 84h2v2h-2zM77 84h2v2h-2zM82 84h2v2h-2zM87 84h2v2h-2zM92 84h2v2h-2zM97 84h2v2h-2zM102 84h2v2h-2z"/>
 <path fill="#b18c78" d="M38 70h15v10H38z"/>
 <path fill="#749b7c" d="M44 48h3v24h-3zM34 52h9v5h-9zM47 44h10v5H47zM47 59h10v5H47zM37 62h8v5h-8z"/>
 <path fill="#a38f78" d="M153 63h4v39h-4zM150 102h11v4h-11z"/>
-<path fill="#cc91a3" d="M169 26h5v37h-5zM167 26h9v8h-9zM161 63h8v6h7v-6h7v11h4v18h-5v8h-18v-5h-7V79h4z"/>
+<path fill="#f393b0" d="M169 26h5v37h-5zM167 26h9v8h-9zM161 63h8v6h7v-6h7v11h4v18h-5v8h-18v-5h-7V79h4z"/>
 <path fill="#ebbbc8" d="M164 74h14v18h-14z"/>
 <path fill="#847c75" d="M170 35h2v50h-2zM167 87h9v3h-9z"/>
 <path fill="#78857c" d="M88 97h24v4H88zM98 101h4v8h-4z"/>
