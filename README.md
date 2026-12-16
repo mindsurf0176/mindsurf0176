@@ -68,7 +68,7 @@
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mindsurf0176/crew-unified"><img src="./assets/project-crew.svg" width="100%" alt="Crew Unified — one shared runtime"></a>
-      <a href="https://github.com/mindsurf0176/crew-unified"><img src="https://raw.githubusercontent.com/mindsurf0176/crew-unified/main/assets/dashboard.png" width="100%" alt="Crew Unified local model connection dashboard"></a>
+      <a href="https://github.com/mindsurf0176/crew-unified"><img src="https://raw.githubusercontent.com/mindsurf0176/crew-unified/main/assets/dashboard.png" width="100%" alt="Crew Unified local dashboard with sample connection data"></a>
       <p><a href="https://github.com/mindsurf0176/crew-unified"><strong>Crew Unified ↗</strong></a><br>Switch model connections while keeping tools, hooks and approval rules. Available as a source alpha.</p>
       <p><a href="https://github.com/mindsurf0176/crew-unified">Read the setup guide ↗</a><br><sub><a href="https://github.com/mindsurf0176/crew-unified/blob/main/assets/dashboard.png">Screenshot source ↗</a></sub></p>
     </td>
