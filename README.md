@@ -34,13 +34,13 @@ AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니
 
 ## 함께 꺼내 놓은 작업
 
-**[OpenDocs ↗](https://github.com/mindsurf0176/opendocs)** · 문서 작업 공간  
+**[OpenDocs ↗](https://github.com/mindsurf0176/opendocs)** · 문서 작업 공간<br>
 DOCX·HWPX·XLSX·PPTX를 열고, CLI와 MCP로 에이전트도 문서를 편집합니다.
 
-**[PIEMU ↗](https://github.com/mindsurf0176/PIEMU)** · iPhone·iPad 에뮬레이터  
+**[PIEMU ↗](https://github.com/mindsurf0176/PIEMU)** · iPhone·iPad 에뮬레이터<br>
 3DS부터 Game Boy까지, 터치와 게임패드로 플레이합니다.
 
-**[Crew Unified ↗](https://github.com/mindsurf0176/crew-unified)** · AI 에이전트 런타임  
+**[Crew Unified ↗](https://github.com/mindsurf0176/crew-unified)** · AI 에이전트 런타임<br>
 모델 연결을 바꿔도 도구·훅·승인 규칙을 유지합니다. 소스 알파로 공개했습니다.
 
 <details>
