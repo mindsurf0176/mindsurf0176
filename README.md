@@ -63,8 +63,8 @@
     <td width="50%" valign="top">
       <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/project-editstyle.svg" width="100%" alt="EditStyle — style by rules"></a>
       <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-applied-cinematic-calm.webp" width="100%" alt="Montic preview after applying EditStyle Cinematic Calm: the active styled timeline and a night-studio shot"></a>
-      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Apply reusable editing rules in Montic. Shown: Cinematic Calm applied to a two-shot studio sample, with still-image motion and fades.</p>
-      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a><br><sub><a href="https://github.com/mindsurf0176/editstyle/blob/master/editstyle/presets/cinematic-calm.md">Cinematic Calm preset ↗</a></sub></p>
+      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Apply reusable editing rules in Montic. Shown: <a href="https://github.com/mindsurf0176/editstyle/blob/master/editstyle/presets/cinematic-calm.md">Cinematic Calm</a> applied to a two-shot studio sample, with still-image motion and fades.</p>
+      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a><br><sub><a href="./assets/editstyle-applied-cinematic-calm.webp">Applied screenshot ↗</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mindsurf0176/crew-unified"><img src="./assets/project-crew.svg" width="100%" alt="Crew Unified — one shared runtime"></a>
