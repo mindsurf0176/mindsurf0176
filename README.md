@@ -7,14 +7,14 @@
 
 <a href="https://minseo.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-mobile-dark.svg">
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/room-banner-mobile-light.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/room-banner-light.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/room-animated-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/room-animated-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/room-animated-dark.svg">
-    <img src="./assets/room-animated-light.svg" width="100%" alt="Minseo's room — a pixel-art CRT, plants and a pink guitar. Step inside.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-mobile-dark-static.svg">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v2-mobile-light-static.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-dark-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v2-light-static.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/studio-hero-v2-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-dark.svg">
+    <img src="./assets/studio-hero-v2-light.svg" width="100%" alt="Minseo’s detailed pixel studio — a softly glowing CRT, walnut desk, city window, sleeping cat, plants and a pink guitar.">
   </picture>
 </a>
 
@@ -62,9 +62,9 @@
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/project-editstyle.svg" width="100%" alt="EditStyle — style by rules"></a>
-      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-rules.png" width="100%" alt="EditStyle Narrated Clean preset rendered on GitHub, showing pacing, transitions and audio rules"></a>
-      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Save pacing, captions and effects in EDITSTYLE.md. Reuse the same rules in Montic and AI agents. The image shows a public preset, not an applied edit.</p>
-      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a><br><sub><a href="https://github.com/mindsurf0176/editstyle/blob/master/editstyle/presets/narrated-clean.md">Rules shown here ↗</a></sub></p>
+      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-applied-cinematic-calm.webp" width="100%" alt="Montic preview after applying EditStyle Cinematic Calm: the active styled timeline and a night-studio shot"></a>
+      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Apply reusable editing rules in Montic. Shown: Cinematic Calm applied to a two-shot studio sample, with still-image motion and fades.</p>
+      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a><br><sub><a href="https://github.com/mindsurf0176/editstyle/blob/master/editstyle/presets/cinematic-calm.md">Cinematic Calm preset ↗</a></sub></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/mindsurf0176/crew-unified"><img src="./assets/project-crew.svg" width="100%" alt="Crew Unified — one shared runtime"></a>
@@ -74,15 +74,5 @@
     </td>
   </tr>
 </table>
-
-### Also in the studio
-
-[PixelForge MCP](https://github.com/mindsurf0176/pixelforge-mcp) — illustrations into pixel sprites with a shared palette.<br>
-[DeskPet](https://github.com/mindsurf0176/deskpet) — a macOS desktop pet that reacts to your coding agent.<br>
-[WaveGuard](https://github.com/mindsurf0176/waveguard) — an offline demo for replaying Wi-Fi CSI recordings.<br>
-[AssetForge](https://github.com/mindsurf0176/assetforge) — normalize, validate and export 2D game assets.<br>
-[Browse all public repositories ↗](https://github.com/mindsurf0176?tab=repositories&type=public)
-
-<a href="https://minseo.dev/profile/en/"><img src="./assets/profile-workbench.webp" width="100%" alt="Minseo Lee. A little studio for useful things. A cobalt-blue terminal, pixel cat, plants and creative tools."></a>
 
 <p align="center"><sub>Made with care, by Minseo.</sub></p>
