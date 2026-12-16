@@ -1,5 +1,7 @@
 <a href="https://minseo.dev/">
   <picture>
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/room-banner-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/room-banner-mobile-light.svg">
     <source media="(prefers-color-scheme: dark)" srcset="./assets/room-banner-dark.svg">
     <img src="./assets/room-banner-light.svg" width="100%" alt="이민서의 작업실 — 브라운관, 식물과 분홍 기타가 있는 픽셀 방. 민서의 방 들어가기">
   </picture>
@@ -18,13 +20,13 @@ AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니
     <td width="50%" valign="top">
       <h3><a href="https://montic.me">Montic ↗</a></h3>
       <a href="https://montic.me"><img src="./assets/montic-editor.webp" width="100%" alt="Montic 실제 편집 화면 — 강릉 영상, 대사와 타임라인"></a>
-      <p>대사를 읽으며 자르는 macOS 영상 편집기. 로컬 타임라인과 내장 MCP로 편집안을 확인하고 적용합니다.</p>
+      <p>대사로 컷을 고르고, MCP로 편집안을 확인하는 macOS 영상 편집기.</p>
       <p><a href="https://montic.me">앱 둘러보기</a> · <a href="https://github.com/mindsurf0176/montic-releases">다운로드·릴리스</a></p>
     </td>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/mindsurf0176/editstyle">EditStyle ↗</a></h3>
       <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-timeline.svg" width="100%" alt="EditStyle 편집 계획 도식 — 2초 리액션 컷, 112% 확대와 자막 타이밍"></a>
-      <p>컷의 호흡, 자막과 효과를 <code>EDITSTYLE.md</code>에 저장합니다. Montic과 AI 에이전트가 같은 규칙을 읽습니다.</p>
+      <p>컷·자막·효과를 <code>EDITSTYLE.md</code>로 저장해 Montic과 에이전트에서 재사용합니다.</p>
       <p><a href="https://github.com/mindsurf0176/editstyle">코드·스킬</a> · <a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Montic 연결</a></p>
     </td>
   </tr>
@@ -32,11 +34,14 @@ AI와 함께 쓰는 도구, 로컬에서 오래 쓸 소프트웨어를 만듭니
 
 ## 함께 꺼내 놓은 작업
 
-| 프로젝트 | 하는 일 |
-| :--- | :--- |
-| [**OpenDocs ↗**](https://github.com/mindsurf0176/opendocs) | DOCX·HWPX·XLSX·PPTX를 여는 문서 작업 공간. CLI와 MCP로 에이전트도 문서를 편집합니다. |
-| [**PIEMU ↗**](https://github.com/mindsurf0176/PIEMU) | iPhone·iPad용 휴대용 게임기 에뮬레이터. 3DS부터 Game Boy까지, 터치와 게임패드로 플레이합니다. |
-| [**Crew Unified ↗**](https://github.com/mindsurf0176/crew-unified) | 모델 연결을 바꿔도 도구·훅·승인 규칙을 유지하는 AI 에이전트 런타임. 소스 알파로 공개했습니다. |
+**[OpenDocs ↗](https://github.com/mindsurf0176/opendocs)** · 문서 작업 공간  
+DOCX·HWPX·XLSX·PPTX를 열고, CLI와 MCP로 에이전트도 문서를 편집합니다.
+
+**[PIEMU ↗](https://github.com/mindsurf0176/PIEMU)** · iPhone·iPad 에뮬레이터  
+3DS부터 Game Boy까지, 터치와 게임패드로 플레이합니다.
+
+**[Crew Unified ↗](https://github.com/mindsurf0176/crew-unified)** · AI 에이전트 런타임  
+모델 연결을 바꿔도 도구·훅·승인 규칙을 유지합니다. 소스 알파로 공개했습니다.
 
 <details>
 <summary>작업실의 다른 도구들</summary>
