@@ -7,14 +7,14 @@
 
 <a href="https://minseo.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-mobile-dark-static.svg">
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v2-mobile-light-static.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-dark-static.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v2-light-static.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/studio-hero-v2-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-hero-v2-dark.svg">
-    <img src="./assets/studio-hero-v2-light.svg" width="100%" alt="Minseo’s detailed pixel studio — a softly glowing CRT, walnut desk, city window, sleeping cat, plants and a pink guitar.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-mobile-dark-static.svg">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v3-mobile-light-static.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-dark-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v3-light-static.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/studio-hero-v3-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-dark.svg">
+    <img src="./assets/studio-hero-v3-light.svg" width="100%" alt="Minseo’s 16-bit pixel studio — a cat moves its tail, CRT code scrolls, and clouds drift past the window.">
   </picture>
 </a>
 
