@@ -7,14 +7,14 @@
 
 <a href="https://minseo.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-mobile-dark-static.svg">
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v3-mobile-light-static.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-dark-static.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-hero-v3-light-static.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/studio-hero-v3-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-hero-v3-dark.svg">
-    <img src="./assets/studio-hero-v3-light.svg" width="100%" alt="Minseo’s 16-bit pixel studio — a cat moves its tail, CRT code scrolls, and clouds drift past the window.">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-mobile-dark-static.svg">
+    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-pixel-mobile-light-static.svg">
+    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-dark-static.svg">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-pixel-light-static.svg">
+    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-mobile-dark.svg">
+    <source media="(max-width: 600px)" srcset="./assets/studio-pixel-mobile-light.svg">
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-pixel-dark.svg">
+    <img src="./assets/studio-pixel-light.svg" width="100%" alt="Minseo’s 16-bit pixel studio — a cat moves its tail, CRT code scrolls, and clouds drift past the window.">
   </picture>
 </a>
 
@@ -28,7 +28,7 @@
 
 ## On my workbench
 
-[**OpenDocs**](https://github.com/mindsurf0176/opendocs) · [**PIEMU**](https://github.com/mindsurf0176/PIEMU) · [**Linker**](https://github.com/mindsurf0176/linker) · [**Montic**](https://github.com/mindsurf0176/montic-releases) · [**EditStyle**](https://github.com/mindsurf0176/editstyle)
+[**OpenDocs**](https://github.com/mindsurf0176/opendocs) · [**PIEMU**](https://github.com/mindsurf0176/PIEMU) · [**Linker**](https://github.com/mindsurf0176/linker) · [**Montic**](https://github.com/mindsurf0176/montic-releases)
 
 <table>
   <tr>
@@ -57,20 +57,6 @@
       <a href="https://github.com/mindsurf0176/montic-releases"><img src="./assets/montic-editor.webp" width="100%" alt="Montic video editor with transcript and timeline"></a>
       <p><a href="https://github.com/mindsurf0176/montic-releases"><strong>Montic ↗</strong></a><br>A local-first macOS video editor. Cut by transcript and review agent edits through built-in MCP.</p>
       <p><a href="https://montic.me/en">Explore the editor ↗</a><br><sub><a href="https://github.com/mindsurf0176/montic-releases/blob/main/docs/images/editor-showcase.webp">Screenshot source ↗</a></sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/project-editstyle.svg" width="100%" alt="EditStyle — style by rules"></a>
-      <a href="https://github.com/mindsurf0176/editstyle"><img src="./assets/editstyle-applied-cinematic-calm.webp" width="100%" alt="Montic preview after applying EditStyle Cinematic Calm: the active styled timeline and a night-studio shot"></a>
-      <p><a href="https://github.com/mindsurf0176/editstyle"><strong>EditStyle ↗</strong></a><br>Apply reusable editing rules in Montic. Shown: <a href="https://github.com/mindsurf0176/editstyle/blob/master/editstyle/presets/cinematic-calm.md">Cinematic Calm</a> applied to a two-shot studio sample, with still-image motion and fades.</p>
-      <p><a href="https://github.com/mindsurf0176/editstyle/blob/master/skills/editstyle/references/montic.md">Connect to Montic ↗</a><br><sub><a href="./assets/editstyle-applied-cinematic-calm.webp">Applied screenshot ↗</a></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/mindsurf0176/crew-unified"><img src="./assets/project-crew.svg" width="100%" alt="Crew Unified — one shared runtime"></a>
-      <a href="https://github.com/mindsurf0176/crew-unified"><img src="https://raw.githubusercontent.com/mindsurf0176/crew-unified/main/assets/dashboard.png" width="100%" alt="Crew Unified local dashboard with sample connection data"></a>
-      <p><a href="https://github.com/mindsurf0176/crew-unified"><strong>Crew Unified ↗</strong></a><br>Switch model connections while keeping tools, hooks and approval rules. Available as a source alpha.</p>
-      <p><a href="https://github.com/mindsurf0176/crew-unified">Read the setup guide ↗</a><br><sub><a href="https://github.com/mindsurf0176/crew-unified/blob/main/assets/dashboard.png">Screenshot source ↗</a></sub></p>
     </td>
   </tr>
 </table>
