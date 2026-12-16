@@ -7,14 +7,8 @@
 
 <a href="https://minseo.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-mobile-dark-static.svg">
-    <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/studio-pixel-mobile-light-static.svg">
-    <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-dark-static.svg">
-    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-pixel-light-static.svg">
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/studio-pixel-mobile-dark.svg">
-    <source media="(max-width: 600px)" srcset="./assets/studio-pixel-mobile-light.svg">
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/studio-pixel-dark.svg">
-    <img src="./assets/studio-pixel-light.svg" width="100%" alt="Minseo’s 16-bit pixel studio — a cat moves its tail, CRT code scrolls, and clouds drift past the window.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/studio-crt-static.png">
+    <img src="./assets/studio-crt-animated.svg" width="100%" alt="Minseo’s Studio — a glossy black cat on a transparent CRT, an orange keyboard, and a mint pixel cat that winks on screen.">
   </picture>
 </a>
 
